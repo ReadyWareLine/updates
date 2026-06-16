@@ -12,8 +12,9 @@ suite (tools for independent, LPFM, terrestrial, and syndicated radio).
   execution calendar.
 
 ## At a glance
-RRW is the **compliance + safety + content layer for small radio** — companion
-tools that bolt onto playout systems (esp. Nextkast) rather than replace them.
+RRW provides **compliance, safety, and content functions for small radio** —
+standalone tools that deliver what playout software doesn't do natively. They run
+on their own, alongside whatever playout a station already uses.
 
 | Family | Products | Job |
 |---|---|---|

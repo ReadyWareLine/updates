@@ -16,17 +16,18 @@ _Last updated: 2026-06-16_
 ReadyWareLine (RRW) builds a suite of small, focused Windows/.NET tools and
 SaaS backends for **independent, LPFM, low-budget terrestrial, and syndicated
 radio broadcasters** — the stations underserved by enterprise broadcast
-vendors. RRW tools are **companions to playout systems** (Nextkast,
-StationPlaylist, RadioDJ, Rivendell, etc.), not replacements: they automate the
-unglamorous-but-mandatory work around the playout — music-reporting cue sheets,
-severe-weather alerting, daily show prep, and library hygiene.
+vendors. RRW tools are **standalone applications** that deliver functions which
+playout systems (Nextkast, StationPlaylist, RadioDJ, Rivendell, etc.) simply
+don't have natively — music-reporting cue sheets, severe-weather alerting, daily
+show prep, and library management. They run on their own, alongside whatever
+playout a station uses, and don't depend on it.
 
 **Strategic thesis:** the playout-automation market is crowded and price-anchored
-near zero (free/open-source options abound). RRW wins not by competing on
-playout, but by owning the **compliance + safety + content layer** that every
-station needs and no playout vendor does well. That layer is sticky (regulatory
-+ daily-workflow), recurring-revenue-friendly, and largely uncontested for the
-small-station segment.
+near zero (free/open-source options abound). RRW doesn't compete there. Instead
+it owns the **compliance + safety + content functions** that every station needs,
+that no playout vendor provides, and that stations otherwise handle by hand or
+not at all. That capability is sticky (regulatory + daily-workflow),
+recurring-revenue-friendly, and largely uncontested for the small-station segment.
 
 **Three headline goals for the next 12 months:**
 1. Establish CueReady as the default cue-sheet/music-reporting tool for Nextkast
@@ -61,7 +62,7 @@ small-station segment.
 ### 2.3 Competitive landscape
 | Layer | Key players | RRW's relationship |
 |---|---|---|
-| Playout / automation | Nextkast, StationPlaylist, RadioDJ, ZaraRadio, Rivendell, DJB, PlayIt Live, Zetta | **Complement, not compete.** Integrate with them (esp. Nextkast). |
+| Playout / automation | Nextkast, StationPlaylist, RadioDJ, ZaraRadio, Rivendell, DJB, PlayIt Live, Zetta | **Adjacent, not competing.** RRW provides functions these systems lack; it runs standalone alongside any of them. |
 | Cue sheets / music reporting | Soundmouse/Orfium (TV/film-leaning, enterprise), manual spreadsheets | RRW = radio-specific, affordable, automated (incl. AudD audio recognition). |
 | Weather/EAS | Dedicated EAS hardware vendors, manual NWS monitoring | RRW = software-only, low-cost, station-segment-specific (LPFM/terrestrial). |
 | Show prep | National prep services (expensive), DIY | RRW = AI-driven, affordable, localized. |
@@ -86,9 +87,9 @@ per-product detail and messaging.)
 
 ### Portfolio positioning statement
 > **ReadyWareLine is the toolkit for the stations the big broadcast vendors
-> ignore.** Affordable, focused Windows tools that handle the compliance,
-> safety, and content work around your playout — so a one-person or
-> volunteer-run station runs like it has a full back office.
+> ignore.** Affordable, focused, standalone Windows tools that do the compliance,
+> safety, and content jobs your playout software was never built to do — so a
+> one-person or volunteer-run station runs like it has a full back office.
 
 ---
 
@@ -104,8 +105,9 @@ per-product detail and messaging.)
 3. **The syndicator / show producer** — distributes a show to many affiliates,
    needs cue sheets per show at scale. → Lead with: Syndicator-CueReady +
    CueReady Audio (AudD scanning). Highest-value B2B accounts.
-4. **The Nextkast user** (cross-cuts all of the above) — already in the playout
-   ecosystem RRW integrates with. → Warmest audience; partner-channel play.
+4. **The Nextkast user** (cross-cuts all of the above) — CueReady is designed to
+   work cleanly with Nextkast (it drops cue sheets where Nextkast reads them),
+   making this a warm, well-qualified audience. → Partner-channel play.
 
 ---
 
@@ -151,10 +153,10 @@ desktop apps, plus SaaS for AIRadioPrep):
 
 ## 7. Go-to-market & channels
 
-1. **Nextkast partnership/integration channel (priority).** CueReady is built for
-   Nextkast users — pursue co-marketing, a listing/mention on Nextkast resources,
-   and integration docs. The Nextkast user base is the warmest, most qualified
-   audience that exists.
+1. **Nextkast partnership channel (priority).** CueReady is designed to work
+   cleanly with Nextkast — pursue co-marketing, a listing/mention on Nextkast
+   resources, and a compatibility/setup guide. The Nextkast user base is the
+   warmest, most qualified audience that exists.
 2. **Community / institutional channels.** REC Networks, Prometheus Radio
    Project, state broadcaster associations, college-radio networks, religious-
    broadcaster networks. These reach LPFM/community buyers directly and credibly.
@@ -206,7 +208,7 @@ is available.
 | Risk | Mitigation |
 |---|---|
 | Buyers have ~no budget | Free tiers + low one-time prices; lead with compliance/safety (must-haves, not nice-to-haves). |
-| Dependence on Nextkast | Keep "works with any playout that reads cue-sheet folders" positioning; broaden integrations. |
+| Over-association with Nextkast | Emphasize that the tools are standalone and "work with any playout that reads cue-sheet folders"; broaden documented compatibility. |
 | AudD / 3rd-party API cost & dependency in CueReady Audio | Usage-based pricing to pass through cost; evaluate fallback recognition. |
 | AI content quality/trust (AIRadioPrep) | Human-in-the-loop editing, region scoping, clear sourcing; lead with time-saved framing. |
 | Tiny, hard-to-reach market | Community-channel and partner strategy over broad paid media. |

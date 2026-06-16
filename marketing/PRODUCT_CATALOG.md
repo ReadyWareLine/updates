@@ -4,6 +4,11 @@ _Companion to `MARKETING_PLAN.md`. Product details marked `[ASSUMPTION]` are
 inferred from public repo names/descriptions and should be confirmed against the
 private source repos before external use._
 
+> **Every RRW product is a standalone application.** Each one delivers a function
+> that playout software doesn't provide natively. They run on their own and don't
+> depend on any playout system — where a product produces files a playout can use
+> (e.g., CueReady's cue sheets), that's interoperability, not a dependency.
+
 ---
 
 ## Family 1 — CueReady (Compliance / music reporting)
@@ -48,8 +53,8 @@ private source repos before external use._
 - **Role:** Flagship recurring-revenue SaaS — highest LTV in the portfolio.
 
 ### PrepReady  _(C# desktop)_
-- **What it is:** `[ASSUMPTION]` Desktop show-prep tool; likely the local client /
-  companion that consumes AIRadioPrep content packages.
+- **What it is:** `[ASSUMPTION]` Standalone desktop show-prep app; likely the
+  local client that consumes AIRadioPrep content packages.
 - **Audience:** On-air talent at small stations.
 - **Message:** _"Your daily prep, organized and on-air-ready."_
 - **Role:** Desktop funnel into the AIRadioPrep subscription.
