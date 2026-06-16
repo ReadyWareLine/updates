@@ -16,11 +16,12 @@ _Last updated: 2026-06-16_
 ReadyWareLine (RRW) builds a suite of small, focused Windows/.NET tools and
 SaaS backends for **independent, LPFM, low-budget terrestrial, and syndicated
 radio broadcasters** — the stations underserved by enterprise broadcast
-vendors. RRW tools are **standalone applications** that deliver functions which
-playout systems (Nextkast, StationPlaylist, RadioDJ, Rivendell, etc.) simply
-don't have natively — music-reporting cue sheets, severe-weather alerting, daily
-show prep, and library management. They run on their own, alongside whatever
-playout a station uses, and don't depend on it.
+vendors. RRW tools are **independent applications** that produce the content a
+playout system then uses — music-reporting cue sheets, severe-weather alerts,
+daily show prep, and library data. They generate functions playout systems
+(Nextkast, StationPlaylist, RadioDJ, Rivendell, etc.) don't have natively, and
+hand that output off for the playout to consume. They don't depend on, attach to,
+or run inside any playout.
 
 **Strategic thesis:** the playout-automation market is crowded and price-anchored
 near zero (free/open-source options abound). RRW doesn't compete there. Instead
@@ -62,7 +63,7 @@ recurring-revenue-friendly, and largely uncontested for the small-station segmen
 ### 2.3 Competitive landscape
 | Layer | Key players | RRW's relationship |
 |---|---|---|
-| Playout / automation | Nextkast, StationPlaylist, RadioDJ, ZaraRadio, Rivendell, DJB, PlayIt Live, Zetta | **Adjacent, not competing.** RRW provides functions these systems lack; it runs standalone alongside any of them. |
+| Playout / automation | Nextkast, StationPlaylist, RadioDJ, ZaraRadio, Rivendell, DJB, PlayIt Live, Zetta | **Upstream, not competing.** RRW is an independent producer of content these systems consume; it adds functions they lack. |
 | Cue sheets / music reporting | Soundmouse/Orfium (TV/film-leaning, enterprise), manual spreadsheets | RRW = radio-specific, affordable, automated (incl. AudD audio recognition). |
 | Weather/EAS | Dedicated EAS hardware vendors, manual NWS monitoring | RRW = software-only, low-cost, station-segment-specific (LPFM/terrestrial). |
 | Show prep | National prep services (expensive), DIY | RRW = AI-driven, affordable, localized. |

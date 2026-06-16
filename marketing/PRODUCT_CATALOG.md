@@ -4,10 +4,11 @@ _Companion to `MARKETING_PLAN.md`. Product details marked `[ASSUMPTION]` are
 inferred from public repo names/descriptions and should be confirmed against the
 private source repos before external use._
 
-> **Every RRW product is a standalone application.** Each one delivers a function
-> that playout software doesn't provide natively. They run on their own and don't
-> depend on any playout system — where a product produces files a playout can use
-> (e.g., CueReady's cue sheets), that's interoperability, not a dependency.
+> **Every RRW product is an independent application.** Each one performs a
+> function playout software doesn't provide natively and produces content the
+> playout system then uses (e.g., CueReady generates cue sheets the playout
+> consumes). The products don't depend on, attach to, or run inside any
+> playout — they create the output and hand it off.
 
 ---
 

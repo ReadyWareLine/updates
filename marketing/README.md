@@ -13,8 +13,9 @@ suite (tools for independent, LPFM, terrestrial, and syndicated radio).
 
 ## At a glance
 RRW provides **compliance, safety, and content functions for small radio** —
-standalone tools that deliver what playout software doesn't do natively. They run
-on their own, alongside whatever playout a station already uses.
+independent tools that produce the content a playout system then uses. They
+deliver what playout software doesn't do natively, generating output (cue sheets,
+alerts, show prep, library data) that the station's playout consumes.
 
 | Family | Products | Job |
 |---|---|---|
